@@ -46,7 +46,7 @@ export const site = {
     bufferMin: 15, // kept free between calls
     currency: 'USD',
     hostTimeZone: 'Europe/Oslo', // opened hours (admin page) are in this time zone
-    daysAhead: 21,
+    daysAhead: 56, // booking window; keep it whole weeks (the copy says "next N weeks"). The admin calendar dims days past it
     minNoticeHours: 24,
     holdMinutes: 15, // how long a time stays reserved while someone is paying
     reminderMinutesBefore: 60, // one reminder email to the client, this long before the call
