@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import ProfileHeader from './components/ProfileHeader'
-import { FrontierHackCard, QuantFrameCard, DiscordCard } from './components/LinkCards'
+import { FrontierHackCard, QuantFrameCard, DiscordCard, LseCard } from './components/LinkCards'
 import BookingSection from './components/booking/BookingSection'
 import { site } from '@/lib/site'
 
@@ -15,6 +15,7 @@ export default function Home() {
           <FrontierHackCard />
           <QuantFrameCard />
           <DiscordCard />
+          <LseCard />
         </div>
 
         <div className="mt-12 px-5">

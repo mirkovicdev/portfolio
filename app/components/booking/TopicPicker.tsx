@@ -3,28 +3,10 @@
 import { useEffect, useState } from 'react'
 import { Check, Copy } from 'lucide-react'
 import { site, formatPrice } from '@/lib/site'
+import { copyText } from '@/lib/copy-text'
 import { chipClass, focusRing } from './styles'
 
 const { booking } = site
-
-// Clipboard API first; textarea fallback for in-app browsers that block it (e.g. Instagram)
-async function copyText(text: string) {
-  try {
-    await navigator.clipboard.writeText(text)
-    return true
-  } catch {
-    const el = document.createElement('textarea')
-    el.value = text
-    el.setAttribute('readonly', '')
-    el.style.position = 'fixed'
-    el.style.opacity = '0'
-    document.body.appendChild(el)
-    el.select()
-    const ok = document.execCommand('copy')
-    el.remove()
-    return ok
-  }
-}
 
 interface Props {
   selected: string | null

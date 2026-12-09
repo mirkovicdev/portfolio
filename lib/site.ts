@@ -41,6 +41,18 @@ export const site = {
     description: 'Ask questions, share progress and meet people on the same path.',
   },
 
+  // Affiliate link, below Discord. The code gives visitors the discount and credits me
+  lse: {
+    href: 'https://londonstrategicedge.com/',
+    title: 'London Strategic Edge',
+    description: 'The largest free archive of market data, plus backtesting and live charts.',
+    discount: '10% off',
+    code: 'MIRKOV',
+    logo: '/lse-logo.jpg', // 744×744, same file as londonstrategicedge.com/lse-logo-square.jpeg, untouched
+    // Part of the logo shown in the icon tile (the two candles), in % of the image: framed in CSS, the file stays whole
+    logoMark: { x: 16.8, y: 32.1, w: 18.7, h: 32.3 },
+  },
+
   booking: {
     durationMin: 45,
     bufferMin: 15, // kept free between calls
