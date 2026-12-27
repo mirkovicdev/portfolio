@@ -10,6 +10,8 @@ import { site } from '@/lib/site'
 // Links from Instagram and others add tracking parameters; canonical tells Google they are all this one page
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
+  // Proves to Google Search Console that the site is mine; removing it ends the access
+  verification: { google: '8o4FnF--gepEZ0MfZlc_TMEWPCqAgdWtpmN7XomkB5E' },
   twitter: { card: 'summary_large_image' }, // shows app/opengraph-image.jpg full width; texts come from openGraph
 }
 
