@@ -2,14 +2,15 @@ import type { Metadata } from 'next'
 import { Inter, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 import { Analytics } from "@vercel/analytics/next"
+import { site } from '@/lib/site'
 
 // Self-hosted by Next.js at build time. Inter for UI, JetBrains Mono for the name and section headings
 const sans = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-sans' })
 const mono = JetBrains_Mono({ subsets: ['latin'], display: 'swap', variable: '--font-mono' })
 
 export const metadata: Metadata = {
-  title: 'Antonije Mirkovic',
-  description: 'Systems response to constraint.',
+  title: site.about.seoTitle,
+  description: site.about.seoDescription,
   keywords: ['quantitative finance', 'software engineer', 'mathematics', 'trading systems', 'machine learning', 'portfolio optimization'],
   authors: [{ name: 'Antonije Mirkovic' }],
   creator: 'Antonije Mirkovic',
@@ -18,14 +19,12 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://mirkovic.dev',
-    title: 'Antonije Mirkovic',
-    description: 'Systems response to constraint.',
+    title: site.about.seoTitle,
+    description: site.about.seoDescription,
     siteName: 'Antonije Mirkovic',
   },
   twitter: {
-    card: 'summary',
-    title: 'Antonije Mirkovic',
-    description: 'Systems response to constraint.',
+    card: 'summary', // title and description are filled in from openGraph
   },
   robots: {
     index: true,

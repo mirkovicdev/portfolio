@@ -1,21 +1,34 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import ProfileHeader from './components/ProfileHeader'
 import { FrontierHackCard, QuantFrameCard, DiscordCard, LseCard } from './components/LinkCards'
+import AboutSection from './components/AboutSection'
+import PersonJsonLd from './components/PersonJsonLd'
 import BookingSection from './components/booking/BookingSection'
 import { site } from '@/lib/site'
+
+// Links from Instagram and others add tracking parameters; canonical tells Google they are all this one page
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+}
 
 export default function Home() {
   return (
     // Phone-width column: full-bleed on mobile, a framed "screen" on larger displays
     <main className="min-h-screen bg-zinc-950 sm:bg-black sm:py-10">
+      <PersonJsonLd />
       <div className="mx-auto w-full max-w-[440px] overflow-hidden bg-zinc-950 pb-10 sm:rounded-[32px] sm:border sm:border-white/[0.08]">
-        <ProfileHeader />
+        <ProfileHeader intro={site.about.intro} />
 
         <div className="mt-8 space-y-3 px-5">
           <FrontierHackCard />
           <QuantFrameCard />
           <DiscordCard />
           <LseCard />
+        </div>
+
+        <div className="mt-12 px-5">
+          <AboutSection />
         </div>
 
         <div className="mt-12 px-5">
