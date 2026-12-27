@@ -23,7 +23,7 @@ export const site = {
       'MSc Mathematics and Physics',
     ],
     description:
-      'I did quant research at a trading firm, then quit to build my own thing. Now I run QuantFrame, a quant learning platform with 15,000+ learners, and FrontierHack, an online quant competition I co-founded.',
+      'I did research at a trading firm, then quit to build my own thing. Now I run QuantFrame, a quant learning platform with 15,000+ learners, and FrontierHack, an online quant competition I co-founded.',
     highlights: [
       'Top 1% in the Norwegian maths olympiad, 2020–21',
       "Invited to Jane Street's Portal program in Zurich, 2025",
