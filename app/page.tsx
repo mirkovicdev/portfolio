@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import ProfileHeader from './components/ProfileHeader'
-import { FrontierHackCard, QuantFrameCard, DiscordCard, LseCard } from './components/LinkCards'
+import { FrontierHackCard, QuantFrameCard, DiscordCard } from './components/LinkCards'
 import AboutSection from './components/AboutSection'
 import PersonJsonLd from './components/PersonJsonLd'
 import BookingSection from './components/booking/BookingSection'
@@ -27,7 +27,6 @@ export default function Home() {
           <FrontierHackCard />
           <QuantFrameCard />
           <DiscordCard />
-          <LseCard />
         </div>
 
         <div className="mt-12 px-5">
